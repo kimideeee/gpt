@@ -6,7 +6,7 @@
 
 ## GitHub Pages
 
-在仓库设置中选择 Deploy from a branch、`main` 和 `/docs`。修改源码后运行 `bun run github-pages` 重新生成整个 `docs/` 并一起提交。项目路径由 `scripts/github-pages.js` 设置。
+在仓库设置中选择 Deploy from a branch、`main` 和 `/ (root)`。修改源码后运行 `bun run github-pages` 更新仓库根目录中的静态页面 并一起提交。项目路径由 `scripts/github-pages.js` 设置。
 
 ## 本地开发
 

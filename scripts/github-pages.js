@@ -1,4 +1,4 @@
-import { cp, rm } from 'node:fs/promises'
+import { cp, readdir } from 'node:fs/promises'
 import { site } from './site.js'
 import './pages.js'
 
@@ -12,5 +12,7 @@ for (const path of new Bun.Glob('**/*.{html,xml,txt}').scanSync({ cwd: 'dist/pag
     .replace(/(href|src)="\/(?!\/)/g, '$1="' + base + '/')
   await Bun.write(file, content)
 }
-await rm('docs', { recursive: true, force: true })
-await cp('dist/pages', 'docs', { recursive: true })
+// 只覆盖生成的同名文件，保留源码和仓库配置。
+for (const name of await readdir('dist/pages')) {
+  await cp('dist/pages/' + name, name, { recursive: true })
+}
