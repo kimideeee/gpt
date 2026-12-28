@@ -1,0 +1,113 @@
+:root {
+  --primary: #151517;
+  --ink: #151517;
+  --line: #e4e4e7;
+  --muted: #616167;
+  --header-border: #e9e9eb;
+  --outline-border: #cfcfd3;
+  --outline-bg: #fafafa;
+  --hero-glow: #c7c8cc;
+  --hero-sky: #e1e2e6;
+  --hero-start: #fcfcfc;
+  --hero-mid: #f1f1f2;
+  --hero-end: #e8e9eb;
+  --badge-text: #242426;
+  --badge-bg: #eaeaeb;
+  --badge-border: #dcdcdf;
+  --title-start: #101012;
+  --title-end: #56575d;
+  --button-border: #d9d9dd;
+  --button-shadow: #10101406;
+  --hover-border: #929297;
+  --button-start: #343437;
+  --button-end: #09090b;
+  --button-glow: #0c0c102b;
+  --trait-icon: #2b2b30;
+  --scene-shadow: #313137;
+  --stack-start: #55565b;
+  --stack-end: #b0b1b6;
+  --stack-shadow: #10101436;
+  --stack-light: #fdfdfd;
+  --stack-edge: #a4a5ab;
+  --stack-face: #e7e8ea;
+  --stack-reflection: #bcbec3;
+  --stack-base: #8c8e95;
+  --stack-glow: #17181b2e;
+  --stack-lower: #d7d8dc;
+  --stack-bottom: #bcbec4;
+  --tile-edge: #d7d8dc;
+  --tile-shadow: #b9babe80;
+  --tile-glow: #10101424;
+  --tile-highlight: #a3a4aa30;
+  --glint-start: #b7b8bc;
+  --glint-end: #38383c;
+  --segment-shadow: #10101414;
+  --card-shadow: #10101406;
+  --card-hover-shadow: #10101410;
+  --card-hover-border: #a2a2a7;
+  --hot-start: #3c3c40;
+  --hot-end: #101012;
+  --soft-bg: #f3f3f4;
+  --soft-border: #e2e2e5;
+  --step-bg: #f9f9fa;
+  --step-text: #38383d;
+  --dialog-shadow: #10101430;
+  --field-bg: #f7f7f8;
+  --menu-shadow: #1010140a;
+  --tier-hover: #858589;
+  --tier-active: #303034;
+  --footer-start: #f6f6f7;
+  --footer-middle: #fcfcfc;
+  --safety-border: #dcdce0;
+  --tutorial-line: #d0d0d3;
+  --tutorial-shadow: #10101406;
+  --tutorial-start: #48484d;
+  --tutorial-end: #141415;
+  --case-start: #f7f7f8;
+  --case-mid: #f0f1f2;
+  --case-text: #313137;
+  --case-line: #c6c6ca;
+  --chat-shadow: #10101414;
+  --reply-start: #39393e;
+  --reply-end: #151518;
+  --chat-action: #f0f0f2;
+  --chat-link: #151517;
+  --chat-hover: #e4e4e6;
+  --blog-ink: #151517;
+  --blog-muted: #616167;
+  --blog-line: #e4e4e7;
+  --blog-bg: #efefef;
+  --blog-link: #222225;
+  --search-border: #dcdce0;
+  --search-shadow: #10101406;
+  --blog-shadow: #10101406;
+  --blog-hover-border: #ababb0;
+  --blog-hover-shadow: #10101412;
+  --callout-bg: #f5f5f6;
+  --table-bg: #f6f6f7;
+}
+
+/* 套餐卡使用独立的深色表面，页面其余区域保持浅色。 */
+#products article, .membership .offers section {
+  --muted: #c5c5cb;
+  --line: #46464b;
+  --p: #fafafa;
+  color: #fff;
+  background: radial-gradient(ellipse at 95% 0, #38383d, transparent 58%), linear-gradient(135deg, #202023, #0c0c0e 86%);
+  border-color: #303034;
+  box-shadow: 0 14px 36px #10101421;
+}
+#products article:hover { border-color: #646469; box-shadow: 0 18px 42px #10101430; }
+#products .hot { background: linear-gradient(110deg, #fcfcfc, #c7c7cf); color: #131315; font-weight: 600; }
+#products .tier-option { background: transparent; border-color: #717177; color: #e3e3e6; }
+#products .tier-option:hover { border-color: white; }
+#products .tier-option.active, #products article .btn, .membership .offers a {
+  color: #111113;
+  border-color: transparent;
+  background: #fafafa;
+}
+#products article .btn:hover, .membership .offers a:hover { background: #dedee3; }
+#products .tier-panel a:hover { text-decoration: underline; }
+#products li, #products .payment-brand, .membership .offers p, .membership .offers li { color: #dedee2; }
+.membership .offers strong, .membership .offers h3 { color: white; }
+main .reading a, main .card { background: linear-gradient(140deg, #f6f6f7, white 78%); border-color: #dedee2; }

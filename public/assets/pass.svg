@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360">
+<defs>
+<linearGradient id="base" x2="1" y2=".8"><stop stop-color="#505054"/><stop offset=".36" stop-color="#232326"/><stop offset=".83" stop-color="#0f0f11"/><stop offset="1" stop-color="#030304"/></linearGradient>
+<linearGradient id="light" x2=".9" y2=".2"><stop stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#dedee2" stop-opacity=".78"/></linearGradient>
+<linearGradient id="edge" x2=".8" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#717178"/></linearGradient>
+<linearGradient id="ribbon" x2="1" y2="0"><stop stop-color="#fff"/><stop offset=".46" stop-color="#a4a5aa"/><stop offset="1" stop-color="#fff"/></linearGradient>
+<clipPath id="card"><rect x="2" y="2" width="596" height="356" rx="35"/></clipPath>
+</defs>
+<g clip-path="url(#card)">
+<rect width="600" height="360" fill="url(#base)"/>
+<path d="M0 331Q215 258 287 119T550 -35H0Z" fill="#fff" opacity=".075"/>
+<circle cx="615" cy="334" r="235" fill="#aaaab1" opacity=".09"/>
+<g stroke="url(#light)" stroke-width="1.4" fill="none"><path d="M 120 416 C 410 120 480 450 650 -12"/>
+<path d="M 126 416 C 413 125 477 445 650 -6"/>
+<path d="M 132 416 C 416 130 474 440 650 0"/>
+<path d="M 138 416 C 419 135 471 435 650 6"/>
+<path d="M 144 416 C 422 140 468 430 650 12"/>
+<path d="M 150 416 C 425 145 465 425 650 18"/>
+<path d="M 156 416 C 428 150 462 420 650 24"/>
+<path d="M 162 416 C 431 155 459 415 650 30"/>
+<path d="M 168 416 C 434 160 456 410 650 36"/>
+<path d="M 174 416 C 437 165 453 405 650 42"/>
+<path d="M 180 416 C 440 170 450 400 650 48"/>
+<path d="M 186 416 C 443 175 447 395 650 54"/>
+<path d="M 192 416 C 446 180 444 390 650 60"/>
+<path d="M 198 416 C 449 185 441 385 650 66"/>
+<path d="M 204 416 C 452 190 438 380 650 72"/>
+<path d="M 210 416 C 455 195 435 375 650 78"/>
+<path d="M 216 416 C 458 200 432 370 650 84"/>
+<path d="M 222 416 C 461 205 429 365 650 90"/>
+<path d="M 228 416 C 464 210 426 360 650 96"/>
+<path d="M 234 416 C 467 215 423 355 650 102"/>
+<path d="M 240 416 C 470 220 420 350 650 108"/>
+<path d="M 246 416 C 473 225 417 345 650 114"/>
+<path d="M 252 416 C 476 230 414 340 650 120"/>
+<path d="M 258 416 C 479 235 411 335 650 126"/>
+<path d="M 264 416 C 482 240 408 330 650 132"/>
+<path d="M 270 416 C 485 245 405 325 650 138"/>
+<path d="M 276 416 C 488 250 402 320 650 144"/>
+<path d="M 282 416 C 491 255 399 315 650 150"/>
+<path d="M 288 416 C 494 260 396 310 650 156"/>
+<path d="M 294 416 C 497 265 393 305 650 162"/>
+<path d="M 300 416 C 500 270 390 300 650 168"/>
+<path d="M 306 416 C 503 275 387 295 650 174"/>
+<path d="M 312 416 C 506 280 384 290 650 180"/>
+<path d="M 318 416 C 509 285 381 285 650 186"/>
+<path d="M 324 416 C 512 290 378 280 650 192"/>
+<path d="M 330 416 C 515 295 375 275 650 198"/>
+<path d="M 336 416 C 518 300 372 270 650 204"/>
+<path d="M 342 416 C 521 305 369 265 650 210"/></g>
+<g transform="translate(33 26) scale(.82)"><g transform="translate(50 50) rotate(-44)" fill="none" stroke-width="11.5" stroke-linecap="round">
+<path d="M0 0 C-9 -11 -12 -16 -21 -16 A16 16 0 0 0 -21 16 C-12 16 -9 11 0 0 S12 -16 21 -16 A16 16 0 0 1 21 16 C12 16 9 11 0 0" stroke="white"/>
+<path d="M-21 16 C-12 16 -9 11 0 0 S12 -16 21 -16" stroke="url(#ribbon)"/>
+</g></g>
+<g fill="white" font-family="Arial,sans-serif">
+<text x="48" y="233" font-weight="bold" font-size="64" letter-spacing="-2">AI Pass</text>
+<text x="51" y="282" font-weight="bold" font-size="20" letter-spacing="6">MEMBERSHIP</text>
+</g>
+<path fill="white" d="M490 56 Q494 87 521 92 Q494 96 490 128 Q486 96 459 92 Q486 87 490 56"/>
+<path fill="#ceced4" d="M529 40 Q531 56 546 58 Q531 60 529 77 Q527 60 512 58 Q527 56 529 40"/>
+</g>
+<rect x="2" y="2" width="596" height="356" rx="35" stroke="url(#edge)" stroke-width="3" fill="none"/>
+</svg>
